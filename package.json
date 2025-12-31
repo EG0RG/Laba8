@@ -1,0 +1,23 @@
+{
+  "name": "l8_nodebase",
+  "version": "1.0.0",
+  "description": "Лабораторная работа по Node.js",
+  "main": "app.js",
+  "scripts": {
+    "start": "set NODE_ENV=development && node app.js",
+    "build": "set NODE_ENV=production && node app.js",
+    "deploy": "set NODE_ENV=domain && node app.js",
+    "dev": "nodemon app.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "bcrypt": "^5.1.0",
+    "dotenv": "^16.0.3",
+    "node-fetch": "^3.3.2"
+  },
+  "devDependencies": {
+    "nodemon": "^2.0.22"
+  }
+}
